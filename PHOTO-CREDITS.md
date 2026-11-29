@@ -418,3 +418,8 @@ row existed). Replaced with a real photograph from Wikimedia Commons.
 - c290-digital-hokusai-freer | https://www.ntt-east.co.jp/art/hokusai-freer/ | Official exhibition artwork photo (© Smithsonian National Museum of Asian Art, Charles Lang Freer Collection) — Hokusai, Flowers and Birds of the Twelve Months
 - c291-ota-ukiyoe-masters | https://www.ukiyoe-ota-muse.jp/eng/exhibition/ | Official exhibition flyer (© Ota Memorial Museum of Art) — Utagawa Kunitora, Dutch Ship Entering Nagasaki Harbour
 - c292-nezu-horu-urushi | https://www.nezu-muse.or.jp/jp/press/pdf/press_261205_HoruUrushi_1.pdf | Official press photo (© Nezu Museum) — carved-lacquer (tsuishu) camellia box from the exhibition press kit
+- c293-yamatane-best-2 | https://www.yamatane-museum.jp/exhibitions/2026/yamatane-collection2.html | Official website photo (© Yamatane Museum of Art) — Higashiyama Kaii works composite from the exhibition page
+- c294-uo10 | https://uo10.jp/assets/images/slider/chi-img01.webp | Official website photo — original drawing page from 'Chi: On the Movements of the Earth' (© Uoto / Shogakukan)
+- c295-koguma-shirokuma | https://play2020.jp/article/kogumachan/ | Official main visual / exhibition poster (© Ken Wakayama / KOGUMA-SHA)
+- c296-funakoshi-naoki-shoto | https://shoto-museum.jp/wp-content/user-data/exhibitions/214naoki/main.jpg | Official website photo — Naoki Funakoshi 'Drawing' (2006), photo by Yoshikazu Ezaki
+- c297-sumida-night-garden-2026 | https://artetokyo.jp/en/programs/sumida_night_garden_of_light_2026/ | Official programme photo (ARTE TOKYO) — Kyu-Yasuda Teien night illumination
