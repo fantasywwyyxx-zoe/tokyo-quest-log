@@ -506,3 +506,9 @@ row existed). Replaced with a real photograph from Wikimedia Commons.
 - c381-rainbow-bridge-promenade | https://commons.wikimedia.org/wiki/File:Rainbow_Bridge_Rainbow_Promenade_(52651804292).jpg | Dick Thomas Johnson, CC BY 2.0 (Wikimedia Commons) — Rainbow Bridge Promenade
 - c382-nanushi-no-taki-park | https://commons.wikimedia.org/wiki/File:Nanushi_no_Taki_Park.JPG | Wikimedia Commons — Nanushi-no-Taki Park
 - c383-joyful-minowa | https://commons.wikimedia.org/wiki/File:Joyful_Minowa_Shopping_street_20250921-1.jpg | Wikimedia Commons — Joyful Minowa Shopping Street
+- c103-akogishi-sai | https://sengakuji.or.jp/worship/images/explanation_17.jpg | Sengakuji Temple — Official website photo — Ako Gishi Festival (Winter)
+- c384-otori-shrine-meguro | https://commons.wikimedia.org/wiki/File:%C5%8Ctori-jinja.jpg | Syced, CC0 (Wikimedia Commons) — Otori Shrine (Meguro)
+- c385-teamlab-planets | https://www.teamlab.art/e/planets/ | teamLab — Official website photo — teamLab Planets TOKYO
+- c387-snowpine-four-seasons | https://mitsui-museum.jp/exhibition/images/261212/img05_1.jpg | Mitsui Memorial Museum — Official website photo — National Treasure: Pine Trees in the Snow and the Four Seasons
+- c388-at-home-cafe-akihabara | https://www.cafe-athome.com/static/images/cafe5f.jpg | at-home cafe — Official website photo — at-home cafe (Maid Cafe) Akihabara Main Store
+- c389-constitutional-memorial-hall | https://www.shugiin.go.jp/ | House of Representatives — Official leaflet photo — Constitutional Memorial Hall
