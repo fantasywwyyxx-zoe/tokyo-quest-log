@@ -423,3 +423,86 @@ row existed). Replaced with a real photograph from Wikimedia Commons.
 - c295-koguma-shirokuma | https://play2020.jp/article/kogumachan/ | Official main visual / exhibition poster (© Ken Wakayama / KOGUMA-SHA)
 - c296-funakoshi-naoki-shoto | https://shoto-museum.jp/wp-content/user-data/exhibitions/214naoki/main.jpg | Official website photo — Naoki Funakoshi 'Drawing' (2006), photo by Yoshikazu Ezaki
 - c297-sumida-night-garden-2026 | https://artetokyo.jp/en/programs/sumida_night_garden_of_light_2026/ | Official programme photo (ARTE TOKYO) — Kyu-Yasuda Teien night illumination
+- c301-nerima-art-museum | https://www.neribun.or.jp/img/sp_mainvisual_hall_m_02.jpg | Official website photo — Nerima Art Museum
+- c302-shakujii-furusato-bunkakan | https://www.neribun.or.jp/img/sp_mainvisual_hall_f_01.jpg | Official website photo — Shakujii Park Furusato Bunka-kan
+- c303-what-museum | https://what.warehouseofart.org/wp-content/uploads/2023/03/09-2000x1333.jpg | Official website photo — WHAT MUSEUM
+- c304-sato-sakura-museum | https://www.satosakura.jp/wp-content/uploads/2019/12/6ffe46185782547da9a9fa24a3a155de-1024x614.jpg | Official website photo — Sato Sakura Museum
+- c305-sugino-costume-museum | https://www.costumemuseum.jp/gallery/image/2007-0808-1736.jpg | Official website photo — Sugino Costume Museum
+- c306-minato-local-history-museum | https://www.minato-rekishi.com/img/minato-rekishi_OGP.png | Official website photo — Minato City Local History Museum
+- c307-musee-tomo | https://www.musee-tomo.or.jp/assets/img/top/ttl_bg.jpg | Official website photo — Musee Tomo
+- c308-shokeikan | https://www.shokeikan.go.jp/_cms/wp-content/themes/shokeikan/assets/img/access/shokeikan.jpg | Official website photo — Shokeikan
+- c309-chuo-local-history-museum | https://www.city.chuo.lg.jp/images/4407/iriguti.jpg | Official website photo — Chuo City Local History Museum
+- c310-tokyo-station-gallery | https://www.ejrcf.or.jp/gallery/common/img/top/img_mv_01_pc.jpg | Official website photo — Tokyo Station Gallery
+- c311-meiji-jingu-museum | https://www.meijijingu.or.jp/museum/images/museum_img01.jpg | Official website photo — Meiji Jingu Museum
+- c312-shinjuku-historical-museum | https://www.regasu-shinjuku.or.jp/rekihaku/wp-content/uploads/2021/02/SRH_02-1.png | Official website photo — Shinjuku Historical Museum
+- c313-nakamuraya-salon-museum | https://www.nakamuraya.co.jp/museum/about/img/img_floor_01.jpg | Official website photo — Nakamuraya Salon Museum of Art
+- c314-saeki-yuzo-atelier | https://www.regasu-shinjuku.or.jp/rekihaku/wp-content/uploads/2021/02/Saeki_01.png | Official website photo — Saeki Yuzo Atelier Memorial Museum
+- c315-nakano-history-folklore-museum | https://www.city.tokyo-nakano.lg.jp/kurashi/bunka/manabu/rekishiminzoku/shiryokannitsuite.images/rekimin_013.JPG | Official website photo — Nakano City Museum of History and Folklore
+- c316-suginami-local-history-museum | https://www.city.suginami.tokyo.jp/images/11755/bunnkann.jpg | Official website photo — Suginami Local History Museum
+- c317-tekigaiso | https://ogikubo3gardens.jp/img/tekigaiso/cover1-pc.jpg | Official website photo — Tekigaiso (Former Konoe Fumimaro Residence)
+- c318-museum-of-modern-japanese-literature | http://www.bungakukan.or.jp/wp-content/uploads/2013/02/%e6%97%a5%e6%9c%ac%e8%bf%91%e4%bb%a3%e6%96%87%e5%ad%a6%e9%a4%a8%ef%bc%88%e5%a4%96%e8%a6%b3%ef%bc%89-300x225.jpg | Official website photo — Museum of Modern Japanese Literature
+- c319-mukai-junkichi-atelier | https://www.setagayaartmuseum.or.jp/annex/mukai/images/index_p_01.jpg | Official website photo — Mukai Junkichi Atelier Museum
+- c320-jidaibori-minkaen | https://www.city.setagaya.lg.jp/images/18017/anndou.jpg | Official website photo — Jidaibori Park Minkaen
+- c321-roka-koshun-en | https://www.tokyo-park.or.jp/park/rokakoshun-en/assets/images/roka01_mainbnr.webp | Official website photo — Roka Koshun-en (Tokutomi Roka Former Residence)
+- c322-tokyo-memorial-hall | https://upload.wikimedia.org/wikipedia/commons/a/a2/Tokyo_Memorial_Hall.jpg | Wikimedia Commons — Tokyo Memorial Hall & Reconstruction Memorial Museum
+- c323-ushijima-shrine | https://upload.wikimedia.org/wikipedia/commons/3/3c/Ushijima_Jinjya-1.jpg | Wikimedia Commons — Ushijima Shrine
+- c324-oji-inari-shrine | http://www.kanko.city.kita.lg.jp/wp/wp-content/uploads/2017/12/4-2.jpg | Kita City (official tourism site) — Oji Inari Shrine
+- c325-gokokuji-temple | https://upload.wikimedia.org/wikipedia/commons/0/05/Gokokuji_-_hondo.jpg | Wikimedia Commons — Gokokuji Temple
+- c326-sekiguchi-cathedral | https://catholic-sekiguchi.jp/wp-content/themes/sekiguchi-church/top/images/mv_img001.jpg | Catholic Sekiguchi Church (official site) — St. Mary's Cathedral, Tokyo
+- c327-kodokan-judo-museum | https://i0.wp.com/www.kodokan.org/wp-content/uploads/2024/02/lib_01-1-1.jpg?resize=530%2C180&ssl=1 | Kodokan (official site) — Kodokan Judo Museum & Library
+- c328-sumiyoshi-shrine-tsukuda | https://upload.wikimedia.org/wikipedia/commons/0/02/Sumiyoshi_jinjya_tokyo.jpg | Wikimedia Commons — Sumiyoshi Shrine (Tsukuda)
+- c329-asakusa-culture-center | https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Asakusa_Culture_Tourist_Information_Center_21_09_2024_Picture_05.jpg/960px-Asakusa_Culture_Tourist_Information_Center_21_09_2024_Picture_05.jpg | Wikimedia Commons — Asakusa Culture Tourist Information Center Viewing Terrace
+- c330-sogenji-temple | https://upload.wikimedia.org/wikipedia/commons/6/60/Sogenji_temple_kappadera.JPG | Wikimedia Commons — Sogenji Temple (Kappa-dera)
+- c331-torikoe-shrine | https://t-navi.city.taito.lg.jp/storage/post_picture/[1200_1200]_20240514184138_1_%E9%B3%A5%E8%B6%8A%E7%A5%9E%E7%A4%BE%E6%8F%90%E4%BE%9B.jpg | Taito City (official tourism site) — Torikoe Shrine
+- c332-toden-omoide-hiroba | https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Arakawa_Tram_Depot_20200215-1.jpg/960px-Arakawa_Tram_Depot_20200215-1.jpg | Wikimedia Commons — Toden Omoide Hiroba
+- c333-adachi-urban-agriculture-park | https://toshino.ces-net.jp/_src/81869414/img20240419161944523004.jpg?v=1795587510915 | Adachi Urban Agriculture Park (official site) — Adachi Urban Agriculture Park
+- c334-akatsuka-botanical-garden | https://static.wixstatic.com/media/8eeee3_9eab1648878747d9bb06dbd5d2f65fb6~mv2.jpg/v1/fill/w_980,h_735,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%E6%9C%AC%E5%9C%92%E5%85%A5%E5%8F%A3_JPG.jpg | Akatsuka Botanical Garden (official site) — Akatsuka Botanical Garden
+- c335-kumagai-morikazu-museum | https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Morikazu_Kumagai_Memorial_Gallery_2021-10-21.jpg/960px-Morikazu_Kumagai_Memorial_Gallery_2021-10-21.jpg | Wikimedia Commons — Kumagai Morikazu Museum of Art
+- c336-kameido-katori-shrine | https://www.kameido-katori.com/assets/img/top_004.jpg | Kameido Katori Shrine (official site) — Kameido Katori Shrine
+- c337-furukawa-shinsui-park | https://www.city.edogawa.tokyo.jp/images/42793/083.jpg | Edogawa City (official site) — Furukawa Shinsui Park
+- c338-nihonbashi-bridge | https://www.nihonbashi-meikyou.jp/common/images/mv_01.jpg | Nihonbashi Preservation Society (official site) — Nihonbashi Bridge
+- c339-shitaya-shrine | https://shitayajinja.or.jp/wp-content/uploads/2022/04/ph_main_01.jpg | Shitaya Shrine (official site) — Shitaya Shrine
+- c340-mejiro-garden | https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Mejiro_Garden_cherry_blossom_2023-03-30.jpg/960px-Mejiro_Garden_cherry_blossom_2023-03-30.jpg | Wikimedia Commons — Mejiro Garden
+- c341-mimeguri-shrine | http://www.tokyo-jinjacho.or.jp/wp/wp-content/uploads/13018.jpg | Tokyo Jinjacho (official shrine registry) — Mimeguri Shrine
+- c342-sumida-heritage-museum | https://upload.wikimedia.org/wikipedia/commons/8/87/%E3%81%99%E3%81%BF%E3%81%A0%E9%83%B7%E5%9C%9F%E6%96%87%E5%8C%96%E8%B3%87%E6%96%99%E9%A4%A8.jpg | Wikimedia Commons — Sumida Heritage Museum
+- c343-ota-yukaku-art | https://www.ukiyoe-ota-muse.jp/wp-content/uploads/2026/11/yukaku-flyer.jpg | Ota Memorial Museum of Art — official exhibition flyer — An Art History of the Pleasure Quarters
+- c344-yayoi-hatoyama-akita | https://www.yayoi-yumeji-museum.jp/wordpress391/wp-content/uploads/2026/06/08a07ffc4ad2eae68d8b4f544a85c834-scaled-e1788752262225.jpg | Yayoi Museum — official site image — Dreaming Contrepoids: Hatoyama Ikuko × Akita Kazunori
+- c345-panasonic-gustavsberg | https://panasonic.co.jp/ew/museum/exhibition/27/270116/img/ex_img1.jpg | Panasonic Shiodome Museum of Art — official exhibition page (Gustavsberg promotional plate, Nationalmuseum) — Swedish Vessels: Life with Gustavsberg
+- c346-what-we-are-the-house | https://what.warehouseofart.org/wp-content/uploads/2026/10/b2b56207372922285ffa3dd36d6bbf50.jpg | WHAT MUSEUM — official exhibition page — WE ARE THE HOUSE: Mukaiyama Tomoko + Takata Fuyuhiko
+- c347-mimt-montmartre | https://www.e-tix.jp/mimt/img/2702.jpg | Mitsubishi Ichigokan Museum — official ticket page key visual — Paris Montmartre: Crossroads of Artists
+- c348-persona-30th-ex | https://event-info.kadokawa.co.jp/persona30th-ex/assets/images/img-ogp.webp | KADOKAWA — official event page key visual (PERSONA 30th EX.) — PERSONA 30th Anniversary Exhibition
+- c349-tobikan-100th-archives | https://tobikan.jp/media/img/poster/2026_archives_l.jpg | Tokyo Metropolitan Art Museum — official exhibition poster — Opening the Beginning: 100 Years of the Tokyo Metropolitan Art Museum
+- c350-tiger-bunny-exhibition | https://tokyoanimecenter.jp/uploads/tigerandbunny/kv.jpg | Tokyo Anime Center — official key visual — TIGER & BUNNY Exhibition: Always Partners
+- c351-asakusa-kabuki-2027 | https://www.kabuki-bito.jp/uploads/images/kouen/1000/2701_asakusa_h_b291b997788dfd3b25398d00c180db33.jpg | Shochiku Kabuki Bito — official performance visual — New Year Asakusa Kabuki 2027
+- c352-asakura-zoo-2026 | https://www.city.taito.lg.jp/bunka_kanko/culturekankyo/shisetsubunkazai/moyoosimono/asakurachouso/asakurazoo.images/asakurazoo.jpg | Taito City — official exhibition page — ASAKURA ZOO 2026
+- c353-nishiarai-hatsudaishi | https://www.nishiaraidaishi.or.jp/img/nishiarai-event-seasons-01-img04.webp | Nishiarai Daishi Sojiji — official site photo — Nishiarai Daishi Hatsudaishi Festival
+- c354-zojoji-setsubun | https://www.zojoji.or.jp/assets_c/2015/10/pc-head_img_setsubun-thumb-900x320-165.jpg | Zojoji Temple — official event page photo — Zojoji Setsubun Tsuina-shiki
+- c355-ultra-heroes-expo-2027 | https://www.ultra-expo.com/wp-content/themes/ultra-expo-2023/assets/img/prism2027/expo2027_top.jpg | Tsuburaya Productions — official event site main visual — Ultra Heroes EXPO 2027 New Year Festival
+- c356-odaiba-art-spot-winter | https://www.odaiba-decks.com/theme/odaibadecks/assets/images/yakei/hero_sp.jpg | DECKS Tokyo Beach — official YAKEI page photo — ART SPOT ODAIBA Winter Illumination
+- c357-ariake-garden-illumination | https://ariake.shopping-sumitomo-rd.com/wp-content/uploads/2026/10/1216_912event_%E3%82%A4%E3%83%AB%E3%83%9F%E3%81%AE%E3%81%BF-1.jpg | Ariake Garden (Sumitomo Fudosan Shopping City) — official event page — Ariake Garden Winter Illuminations
+- c358-adachi-hikari-no-saiten | https://www.adachikanko.net/wp-content/uploads/2026/10/PC-700x452.jpg | Adachi City Tourism Exchange Association — official event page — Adachi Hikari no Saiten 2026 (Festival of Lights)
+- c359-comitia-158 | https://www.comitia.co.jp/images/158flier.jpg | COMITIA Executive Committee — official flier — COMITIA 158
+- c360-ome-daruma-ichi | https://www.city.ome.tokyo.jp/uploaded/image/6568.JPG | Ome City — official tourism page photo — Ome Daruma Market
+- c361-blue-lock-animate-cafe-hareza | https://cdn.animatecafe.jp/cafeweb/images/1hlfKRyQSZACM01tnijsbnp6DmL5cn8S.jpg | Animate Cafe — official event visual — Blue Lock × Animate Cafe Stand Hareza Ikebukuro
+- c362-saint-seiya-chugai-grace-cafe | https://chugai-grace-cafe.jp/wp-content/uploads/2026/stsy/main_sby.jpg | Chugai Grace Cafe — official event visual — Saint Seiya × Chugai Grace Cafe Shibuya
+- c363-samurai-troopers-popup | https://www.samurai-trooper.net/yoroiden/images/ogp.jpg | Samurai Trooper official site (Bandai Namco Filmworks) — official visual — Yoroiden Samurai Troopers POP UP SHOP 'Fuyu no Machiawase'
+- c364-smell-popup-amnibus | https://img.store.amnibus.com/wp-content/uploads/e61c4d0f023aa6877878fe7781197848.jpg | AMNIBUS STORE — official event visual — 'SMELL' POP UP SHOP in AMNIBUS STORE -blue-
+- c365-idolish7-harmony-lounge-10 | https://www.animate.co.jp/ex/idolish7_harmony_lounge/images/idolish7_harmony_lounge_ogp.png | Animate (Harmony Lounge special site) — official visual — IDOLiSH7 Harmony Lounge #10 'Mofumofu Parade Patisserie Daisakusen'
+- c366-onegai-aipri-share-cafe | https://anique.jp/assets/news-f1a1d8e9b084ef3129750574.jpg | Anique Inc. — official announcement visual — Onegai AiPri 'Buzzlium Cafe' at Share CAFE
+- c367-hey-hirose-entertainment-yard | https://www.taito.co.jp/Content/images/zone/0/201407/92960f36-736e-4d88-b2c2-87414ee093dd_m_01_ja.jpg | TAITO — official store page photo — Hey (Hirose Entertainment Yard)
+- c368-beep-akihabara | https://www.akihabara-beep.com/imgv2/top-mv-sp.webp | BEEP Akihabara — official site main visual — BEEP Akihabara
+- c369-gashapon-department-store-ikebukuro | https://bandainamco-am.co.jp/images/others/capsule-toy-store/common/gasha_ogp.png | Bandai Namco Amusement — official store page visual — Gashapon Department Store Ikebukuro
+- c370-ffxiv-eorzea-cafe-akihabara | https://paselabo.pasela.co.jp/ff_eorzea/images/img_sli_01.webp | Pasela Resorts — official Eorzea Cafe visual — Final Fantasy Eorzea Cafe Akihabara
+- c371-tokyo-mystery-circus | https://mysterycircus.jp/tokyo/wp-content/uploads/2017/10/ogp.jpg | SCRAP — official Tokyo Mystery Circus visual — Tokyo Mystery Circus
+- c372-nanja-town | https://bandainamco-am.co.jp/tp/images/banner/theme_park/bnr_namjatown.jpg | Bandai Namco Amusement — official Namja Town visual — Nanja Town
+- c373-ameshin-hanakawado | http://www.ame-shin.com/wp-content/themes/new_ameshin/assets/img/card/card-workshop-002.jpg | Asakusa Amezaiku Ameshin — official workshop photo — Asakusa Amezaiku Ameshin (Hanakawado)
+- c374-mokuhankan | https://mokuhankan.com/parties/images/our_shop.jpg | Mokuhankan — official shop photo — Mokuhankan
+- c375-maito-design-works | https://maitokomuro.com/hp/wp-content/uploads/step_01.jpg | Maito Design Works — official indigo dyeing photo — Maito Design Works (Natural Dye Studio)
+- c376-some-no-sato-ochiai | https://www.ochiai-san.com/cwp/wp-content/uploads/2018/04/3632ec2e5c55675cebb1f0b49df88422.jpg | Some no Sato Ochiai — official site photo — Some no Sato Ochiai (Futaba-en Dye Works)
+- c377-kintsugi-tsugu-tsugu-ebisu | https://kintsugi-girl.com/wp-content/uploads/2022/08/椎名美月さん金継ぎ中.jpg | Kintsugi Tsugu Tsugu — official workshop photo — Kintsugi Tsugu Tsugu (Ebisu)
+- c378-eko-in-temple | https://commons.wikimedia.org/wiki/File:Gate_of_Ekoin_2008_August.jpg | Morio, CC BY-SA 3.0 (Wikimedia Commons) — Eko-in Temple
+- c379-otori-shrine-asakusa | https://commons.wikimedia.org/wiki/File:%C5%8Ctori_jinja_Taito,_Tokyo02.jpg | Higa4, CC0 (Wikimedia Commons) — Otori Shrine (Asakusa)
+- c380-kawasaki-city-hall-sky-deck | https://commons.wikimedia.org/wiki/File:Kawasaki_City_New_Main_Government_Building.jpg | Lucky-japan, CC BY-SA 4.0 (Wikimedia Commons) — Kawasaki City Hall Sky Deck
+- c381-rainbow-bridge-promenade | https://commons.wikimedia.org/wiki/File:Rainbow_Bridge_Rainbow_Promenade_(52651804292).jpg | Dick Thomas Johnson, CC BY 2.0 (Wikimedia Commons) — Rainbow Bridge Promenade
+- c382-nanushi-no-taki-park | https://commons.wikimedia.org/wiki/File:Nanushi_no_Taki_Park.JPG | Wikimedia Commons — Nanushi-no-Taki Park
+- c383-joyful-minowa | https://commons.wikimedia.org/wiki/File:Joyful_Minowa_Shopping_street_20250921-1.jpg | Wikimedia Commons — Joyful Minowa Shopping Street
