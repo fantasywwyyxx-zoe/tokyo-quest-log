@@ -512,3 +512,8 @@ row existed). Replaced with a real photograph from Wikimedia Commons.
 - c387-snowpine-four-seasons | https://mitsui-museum.jp/exhibition/images/261212/img05_1.jpg | Mitsui Memorial Museum — Official website photo — National Treasure: Pine Trees in the Snow and the Four Seasons
 - c388-at-home-cafe-akihabara | https://www.cafe-athome.com/static/images/cafe5f.jpg | at-home cafe — Official website photo — at-home cafe (Maid Cafe) Akihabara Main Store
 - c389-constitutional-memorial-hall | https://www.shugiin.go.jp/ | House of Representatives — Official leaflet photo — Constitutional Memorial Hall
+- c390-yasukuni-shrine | https://www.yasukuni.or.jp/assets/carousel/1.jpg | Yasukuni Shrine — Official website photo — Yasukuni Shrine
+- c391-oji-fox-parade | https://kitsune.tokyo-oji.jp/ | Oji Fox Parade Committee — Official website photo — Oji Fox Parade
+- c392-queer-art-lessons | https://art.parco.jp/museumtokyo/detail/?id=2063 | Hana Yagi, photo: Elizaveta Porodina — PARCO press photo — Queer Art Lessons: Queer Life and the Constellation of Art
+- c393-postal-art-fuchu | https://www.city.fuchu.tokyo.jp/art/tenrankai/kikakuten/2026_Postal-Art.html | Postal Museum — Official exhibition photo — Postal Art
+- c394-happoen-garden | https://happo-en.com/wp/wp-content/uploads/2024/07/八芳園-庭園-水亭.jpg | Happo-en — Official website photo — Happo-en Garden
