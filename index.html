@@ -14135,6 +14135,20 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 #view-home .hs-img { aspect-ratio: 16 / 10; }
 
 #view-home #homeTagline, #view-home #homeSub { display: none; }
+
+/* Q-441 audit fixes F1-F6 */
+dialog#detail .cleared-line { order: 1; }
+dialog#detail .detail-more { height: auto; margin-top: 0; padding: 6px 0 2px; }
+dialog#detail .detail-more span { transform: none; }
+dialog#detail .detail-actions .undo-link { grid-column: 1 / -1; justify-self: center; padding: 4px 10px; font-size: 13px; }
+dialog#detail .detail-actions .undo-link[hidden] { display: none; }
+dialog#detail .save-fab { width: auto; padding: 0 12px; gap: 5px; font-family: inherit; font-size: 12.5px; font-weight: 800; letter-spacing: .02em; }
+body[data-view="map"] .map-box:not(.in-big) .loc-chip { top: calc(74px + env(safe-area-inset-top, 0px)); bottom: auto; }
+#view-home .feed-save { width: 40px; height: 40px; }
+#view-home .feed-save svg { width: 19px; height: 19px; }
+.ms-save { flex: none; width: 36px; height: 36px; border-radius: 10px; border: 2px solid var(--line-c); background: var(--paper); color: var(--ink); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; padding: 0; }
+.ms-save svg { width: 17px; height: 17px; }
+.ms-save.is-on { background: var(--lemon); }
 </style>
   </head>
   <body data-view="map">
@@ -15283,7 +15297,7 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
           <p class="checkin-msg" id="checkinMsg" hidden></p>
           <button class="manual-link" id="btnManualClear" type="button" hidden></button>
           <p class="checkin-note" id="checkinNote"></p>
-          <button class="undo-link" id="btnUndo" type="button" hidden></button>
+          
           </div>
           <div class="detail-more" id="detailMore" hidden aria-hidden="true"><span>▼</span></div>
         </div>
@@ -15293,6 +15307,7 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
           <a class="rpg-btn btn-maps" id="btnMaps" href="#" target="_blank" rel="noopener" hidden></a>
           <a class="rpg-btn btn-official" id="btnOfficial" href="#" target="_blank" rel="noopener"></a>
           <button class="rpg-btn btn-back wide" id="btnBack" type="button"></button>
+          <button class="undo-link" id="btnUndo" type="button" hidden></button>
         </div>
       </div>
     </dialog>
@@ -17691,7 +17706,7 @@ var qrcode = function() {
          Progress lives in localStorage + the cloud save, so reloads
          lose nothing. Any failure is completely silent. */
       (function () {
-        var BUILD_ID = "tql-20261201-1213-q440-9609976c";
+        var BUILD_ID = "tql-20261201-1638-q441-4c1c8089";
         window.TQL_BUILD_ID = BUILD_ID;
         var TRY_KEY = "tql_ver_try";
         var lastCheck = 0;
@@ -29846,7 +29861,7 @@ function drawRunnerFrame(ctx, frame, blink) {
       /* Q-243: the state pill renders beside the No. line, not
          in the head chips row (keeps the chips to one line). */
       function stateBadgeOnly(e) {
-        if (isCleared(e.id)) return '<span class="state-badge cleared">' + L().clearedBtn + "</span>";
+        if (isCleared(e.id)) return ""; /* Q-441 F6: no duplicate state pill */
         return "";
       }
 
@@ -30766,6 +30781,7 @@ function drawRunnerFrame(ctx, frame, blink) {
           rowThumbHTML(e, "ms-banner") +
           '<span class="ms-main"><span class="ms-name"><span class="ms-name-t">' + esc(evName(e)) + '</span>' + '</span>' +
           '<span class="ms-meta">' + esc(areaName(e.area)) + " · " + esc(catName(e.category)) + " · " + esc(evPrice(e)) + distTxt + keyTxt + (clr ? " · " + esc(L().clearedStamp) : "") + '</span></span>' +
+          '<button type="button" class="ms-save' + (isSaved(e.id) ? " is-on" : "") + '" data-ms-save="' + e.id + '" aria-label="' + esc(L().mineSave) + '">' + ICONS.bookmark + '</button>' +
           '<button type="button" class="ms-open">' + esc(L().listOpen) + '</button>' +
           '</div>';
       }
@@ -31422,7 +31438,7 @@ function drawRunnerFrame(ctx, frame, blink) {
         if (e.img) {
           dp.hidden = false;
           dp.style.cursor = "zoom-in";
-          dp.innerHTML = '<img class="qp-main" src="' + e.img + '" alt="">' + '<span class="qp-cap">' + esc(areaName(e.area)) + "</span>" + '<button class="poster-fab save-fab" id="btnSaveFab" type="button" aria-label="' + esc(t.mineSave) + '">' + ICONS.bookmark + '</button>' + '<button class="poster-fab" id="btnPoster" type="button" aria-label="' + esc(t.posterBtn) + '"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15.5V5"/><path d="M6.5 10L12 4.5L17.5 10"/><path d="M5 13.5v5A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-5"/></svg></button>';
+          dp.innerHTML = '<img class="qp-main" src="' + e.img + '" alt="">' + '<span class="qp-cap">' + esc(areaName(e.area)) + "</span>" + '<button class="poster-fab save-fab" id="btnSaveFab" type="button" aria-label="' + esc(t.mineSave) + '">' + ICONS.bookmark + '<span class="save-fab-txt">' + esc(t.mineSave) + '</span>' + '</button>' + '<button class="poster-fab" id="btnPoster" type="button" aria-label="' + esc(t.posterBtn) + '"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15.5V5"/><path d="M6.5 10L12 4.5L17.5 10"/><path d="M5 13.5v5A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-5"/></svg></button>';
           var _fb = dp.querySelector("#btnPoster");
           if (_fb) _fb.addEventListener("click", function (ev) { ev.stopPropagation(); sfx("accept"); shareQuestPoster(); });
           var _sb = dp.querySelector("#btnSaveFab");
@@ -31554,7 +31570,7 @@ function drawRunnerFrame(ctx, frame, blink) {
         var b = document.querySelector("#detail .detail-body");
         var m = document.getElementById("detailMore");
         if (!b || !m) return;
-        m.hidden = (b.scrollHeight - b.scrollTop - b.clientHeight) <= 8;
+        m.hidden = (b.scrollHeight - b.scrollTop - b.clientHeight) <= 60; /* Q-441 F2 */
       }
       /* ONE stateful quest button: CHECK IN -> CLEAR (Q-411:
          accept retired; check-in is direct). The manual-clear
@@ -31568,7 +31584,7 @@ function drawRunnerFrame(ctx, frame, blink) {
         var curEv = byId(currentId);
         var ns = !clr && isNotStarted(curEv);
         var svEl = document.getElementById("btnSaveFab");
-        if (svEl) { var svd = isSaved(currentId); svEl.innerHTML = ICONS.bookmark; svEl.classList.toggle("is-on", svd); svEl.hidden = clr; svEl.setAttribute("aria-pressed", String(svd)); }
+        if (svEl) { var svd = isSaved(currentId); svEl.innerHTML = ICONS.bookmark + '<span class="save-fab-txt">' + esc(svd ? t.mineSavedDone : t.mineSave) + '</span>'; svEl.classList.toggle("is-on", svd); svEl.hidden = false; /* Q-441 F5e */ svEl.setAttribute("aria-pressed", String(svd)); }
         /* Q-248: the state pill beside the No. line is state
            too -- re-render it here so accept / abandon / clear
            update it in place, without closing the detail. */
@@ -35687,6 +35703,12 @@ function drawZoneStamp(cv, zoneId, mode) {
         sfx("move"); renderSearch();
       });
       document.getElementById("msResults").addEventListener("click", function (ev) {
+        var _sb441 = ev.target.closest ? ev.target.closest("[data-ms-save]") : null;
+        if (!_sb441) return;
+        ev.stopImmediatePropagation();
+        saveFlow(_sb441.getAttribute("data-ms-save"), function () { renderSearch(); });
+      });
+      document.getElementById("msResults").addEventListener("click", function (ev) {
         var row = ev.target.closest("[data-row-open]");
         if (!row) return;
         sfx("open");
@@ -36915,7 +36937,7 @@ function drawZoneStamp(cv, zoneId, mode) {
         if (!byId(id)) return;
         ensureLists();
         var i = state.saved.indexOf(id);
-        if (i === -1) { state.saved.push(id); state.lists[0].items.push(id); sfx("accept"); }
+        if (i === -1) { state.saved.push(id); state.lists[0].items.push(id); sfx("accept"); showCoinMsg(L().mineSavedDone + " · " + listName(state.lists[0]), 1800); }
         else { state.saved.splice(i, 1); state.lists.forEach(function (l) { var j = l.items.indexOf(id); if (j !== -1) l.items.splice(j, 1); }); sfx("back"); }
         save(); syncMineBadge();
       }
@@ -37070,6 +37092,7 @@ function drawZoneStamp(cv, zoneId, mode) {
         for (var i = 0; i < state.lists.length; i++) if (state.lists[i].id === targetId) state.lists[i].items.push(id);
         if (state.saved.indexOf(id) === -1) state.saved.push(id);
         save(); sfx("accept"); syncMineBadge();
+        var _tl441 = state.lists.filter(function (l) { return l.id === targetId; })[0]; if (_tl441) showCoinMsg(L().mineSavedDone + " · " + listName(_tl441), 1800);
         closeListPick(); renderMine(); renderHome();
         if (done) done();
       }
@@ -37101,7 +37124,7 @@ function drawZoneStamp(cv, zoneId, mode) {
           if (listFormSaveId) {
             var qid = listFormSaveId;
             if (state.saved.indexOf(qid) === -1) state.saved.push(qid);
-            nl.items.push(qid);
+            nl.items.push(qid); showCoinMsg(L().mineSavedDone + " · " + name, 1800);
             syncMineBadge(); renderHome();
             if (listFormDone) { var fd = listFormDone; listFormDone = null; fd(); }
             listFormSaveId = null;
