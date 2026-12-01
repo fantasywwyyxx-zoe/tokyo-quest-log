@@ -517,3 +517,6 @@ row existed). Replaced with a real photograph from Wikimedia Commons.
 - c392-queer-art-lessons | https://art.parco.jp/museumtokyo/detail/?id=2063 | Hana Yagi, photo: Elizaveta Porodina — PARCO press photo — Queer Art Lessons: Queer Life and the Constellation of Art
 - c393-postal-art-fuchu | https://www.city.fuchu.tokyo.jp/art/tenrankai/kikakuten/2026_Postal-Art.html | Postal Museum — Official exhibition photo — Postal Art
 - c394-happoen-garden | https://happo-en.com/wp/wp-content/uploads/2024/07/八芳園-庭園-水亭.jpg | Happo-en — Official website photo — Happo-en Garden
+- c395-super-kaguya-tokyo-dome-city | https://www.tokyo-dome.co.jp/files/facilities/atraku/event/CPK/lp_bo.jpg | Tokyo Dome City — Official event page photo — Big O & Thunder Dolphin
+- c396-baobao-traveling-lucent-paris | https://www.isseymiyake.com/cdn/shop/files/BB_traveling_lucent_2026nov26_02.jpg?v=1794983437 | ISSEY MIYAKE / Romain Laprade — Official project photo — LUCENT bag in Paris
+- c397-designing-connections | https://www.designhub.jp/exhibitions/designingconnections | Tokyo Midtown Design Hub — Official exhibition photo — Optimus Prime
