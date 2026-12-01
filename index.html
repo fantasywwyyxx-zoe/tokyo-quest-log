@@ -14107,6 +14107,34 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 #view-home #homeQuick .hq-btn .hq-label { white-space: nowrap; line-height: 1; }
 #view-home #homeQuick .hq-btn .hq-ico { display: inline-flex; align-items: center; width: 13px; height: 13px; }
 #view-home #homeQuick .hq-btn .hq-ico svg { width: 13px; height: 13px; }
+
+/* Q-440 home scheme B */#view-home { background: #FBF5E6; }
+#view-home .home-panel { gap: 10px; padding: 12px 10px 18px; }
+#view-home .ha-title, #view-home #feedTitle { font-size: 15px; font-weight: 800; display: inline-flex; align-items: center; gap: 7px; }
+#view-home .ha-title::before, #view-home #feedTitle::before { content: ""; width: 8px; height: 8px; background: var(--primary); border-radius: 2px; flex: none; }
+#view-home #homeAreasRow { gap: 8px; margin-top: 8px; }
+#view-home .ha-tile { display: flex; flex-direction: row; align-items: baseline; justify-content: space-between; padding: 9px 11px; border: 1.5px solid rgba(34,48,60,.42); border-radius: 10px; box-shadow: none; background: var(--paper); }
+#view-home .ha-name { font-size: 13.5px; font-weight: 700; }
+#view-home .ha-count { font-size: 11px; font-weight: 500; color: rgba(34,48,60,.55); }
+#view-home .feed-head { align-items: center; }
+#view-home #feedAll { border: 1.5px solid rgba(34,48,60,.42); box-shadow: none; font-weight: 700; }
+#view-home .hs-card { border: 2px solid var(--ink); border-radius: 14px; box-shadow: 0 2px 0 rgba(34,48,60,.10); }
+#view-home .hs-name { font-size: 14.5px; font-weight: 700; padding: 9px 12px 0; }
+#view-home .hs-meta { font-size: 11.5px; font-weight: 500; color: rgba(34,48,60,.62); padding: 3px 12px 11px; }
+#view-home #homeQuick .hq-btn { gap: 3px; border-radius: 10px; border: 1.5px solid rgba(34,48,60,.42); font-weight: 700; box-shadow: none; }
+#view-home #homeQuick .hq-btn .hq-ico { width: 11px; height: 11px; }
+#view-home #homeQuick .hq-btn .hq-ico svg { width: 11px; height: 11px; }
+#view-home #homeQuick .hq-label { font-size: 10.5px; }
+#view-home .home-head { background: transparent; border: none; border-radius: 0; padding: 2px 2px 0; box-shadow: none; }
+#view-home .home-tagline { font-size: 15px; font-weight: 800; }
+#view-home .home-sub { display: none; }
+#view-home .home-search { border: 1.5px solid rgba(34,48,60,.55); border-radius: 10px; margin-top: 8px; box-shadow: none; height: 44px; background: var(--paper); }
+#view-home .home-search input { font-size: 13px; font-weight: 500; }
+#view-home #homeAreasRow { display: flex; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+#view-home .ha-tile { flex: 0 0 auto; gap: 8px; padding: 8px 12px; }
+#view-home .hs-img { aspect-ratio: 16 / 10; }
+
+#view-home #homeTagline, #view-home #homeSub { display: none; }
 </style>
   </head>
   <body data-view="map">
@@ -14643,8 +14671,9 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
             <form class="home-search" id="homeSearchForm" role="search"><span class="hsearch-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#22303c" stroke-width="2.4"/><path d="M15.5 15.5 L21 21" stroke="#22303c" stroke-width="2.4" stroke-linecap="round"/></svg></span><input id="homeSearchInput" type="search" autocomplete="off" enterkeyhint="search"><button class="hsearch-go" id="homeSearchGo" type="submit"></button></form>
           </div>
           <div class="home-quick" id="homeQuick"><button class="hq-btn" type="button" data-hq="ending"><span class="hq-ico"></span><span class="hq-label"></span></button><button class="hq-btn" type="button" data-hq="free"><span class="hq-ico"></span><span class="hq-label"></span></button><button class="hq-btn" type="button" data-hq="near"><span class="hq-ico"></span><span class="hq-label"></span></button><button class="hq-btn" type="button" data-hq="random"><span class="hq-ico"></span><span class="hq-label"></span></button></div>
-          <section class="home-feed" id="homeFeed"><div class="feed-head"><span id="feedTitle"></span><button class="hs-all" id="feedAll" type="button"></button></div><div class="hs-row" id="feedRow"></div><div class="hs-dots" id="feedDots"></div></section>
           <div class="home-areas" id="homeAreas"><div class="ha-title" id="homeAreasTitle"></div><div class="ha-row" id="homeAreasRow"></div></div>
+          <section class="home-feed" id="homeFeed"><div class="feed-head"><span id="feedTitle"></span><button class="hs-all" id="feedAll" type="button"></button></div><div class="hs-row" id="feedRow"></div><div class="hs-dots" id="feedDots"></div></section>
+          
         </div>
       </section>
 
@@ -17662,7 +17691,7 @@ var qrcode = function() {
          Progress lives in localStorage + the cloud save, so reloads
          lose nothing. Any failure is completely silent. */
       (function () {
-        var BUILD_ID = "tql-20261201-0725-q439-7f4f659b";
+        var BUILD_ID = "tql-20261201-1213-q440-9609976c";
         window.TQL_BUILD_ID = BUILD_ID;
         var TRY_KEY = "tql_ver_try";
         var lastCheck = 0;
