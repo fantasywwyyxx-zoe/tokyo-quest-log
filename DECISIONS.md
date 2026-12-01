@@ -1299,3 +1299,11 @@ Zoe ordered a full-site UI audit by a dedicated agent (report: ~/workspace/ui-au
 - F5 save UX: (a) detail save FAB is now a labelled pill (ICONS.bookmark + 保存/保存済み ✓ span) — BOTH paint sites (openDetail markup + refreshDetailButtons); (b) showCoinMsg toast on every completed save with the receiving list's name — toggleSave save-branch, pickList, submitListForm create+save; unsaves stay silent; (c) .feed-save 30→40px; (d) browse list rows carry a .ms-save bookmark button (36px, is-on lemon) wired by a delegated #msResults listener registered BEFORE the row-open one + stopImmediatePropagation; row body still opens the detail; (e) refreshDetailButtons no longer hides the save FAB on cleared quests (svEl.hidden = false).
 - F6: stateBadgeOnly returns "" — the green action button is the single cleared-state carrier; the header pill is retired (both paint sites flow through stateBadgeOnly).
 - Probe q441_probe.mjs 21/21 PASS (incl. real-tap undo, row save with exact toast text, denied-geolocation chip); fits + share suites ALL PASS. One probe lesson: the toast's .show class read flaked under headless timer throttling — the instrumented run proved the call/class/persist; the row-save assert now compares the toast TEXT (set synchronously) instead.
+
+## Q-442 — UI audit fixes F7–F10 (2026-12-01, LIVE, token tql-20261201-1719-q442-99ba465d)
+Zoe: 「其他的也修复」 — the four minor audit findings deferred in Q-441.
+- F7: dialog#detail .dp-range { white-space: nowrap; flex: none } + .detail-period-row { flex-wrap: wrap } — the status text （開催中・あとN日） drops to its own line; the range never breaks mid-token (probe: 「2026年10月30日〜1月11日」 one line, 20px).
+- F8: #searchModal .ms-free { min-height: 36px } (was ~23px, the sheet's smallest target; probe 36px).
+- F9: #view-mine .mine-manage-btn gets the standard button chrome (paper bg, 2px frame, radius 10, shadow, min-height 34; probe 37px, border 2px) — rename/delete keep their blue/red text colours.
+- F10: ICONS.ticket redrawn — one evenodd path: side notches r2.7 + perforation punched as three r1 holes at x10.7; the old fixed-navy (#26339b) dots are gone (theme-safe). Zoom-verified in the gacha pill: notches + perforation dots read clearly at header size.
+- Probe q442 5/5 PASS + visual checks (mine buttons, gacha pill zoom); fits + share suites ALL PASS. The audit backlog is now fully cleared (F1–F10).
