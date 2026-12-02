@@ -14156,6 +14156,10 @@ dialog#detail .dp-range { white-space: nowrap; flex: none; }
 #searchModal .ms-free { min-height: 36px; }
 #view-mine .mine-manage-btn { background: var(--paper); border: 2px solid var(--line-c); border-radius: 10px; box-shadow: 0 2px 0 var(--edge); padding: 7px 12px; min-height: 34px; }
 #view-mine .mine-manage-btn:active { transform: translateY(2px); box-shadow: 0 0 0 var(--edge); }
+
+/* Q-444: mine manage row aligned — two equal buttons spanning the row, edges flush with the chips above */
+#view-mine .mine-manage { justify-content: stretch; gap: 8px; }
+#view-mine .mine-manage-btn { flex: 1 1 0; text-align: center; }
 </style>
   </head>
   <body data-view="map">
@@ -17713,7 +17717,7 @@ var qrcode = function() {
          Progress lives in localStorage + the cloud save, so reloads
          lose nothing. Any failure is completely silent. */
       (function () {
-        var BUILD_ID = "tql-20261202-0720-q443-6743f694";
+        var BUILD_ID = "tql-20261202-0957-q444-fa288973";
         window.TQL_BUILD_ID = BUILD_ID;
         var TRY_KEY = "tql_ver_try";
         var lastCheck = 0;
