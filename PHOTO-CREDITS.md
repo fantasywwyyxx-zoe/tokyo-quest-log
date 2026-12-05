@@ -663,3 +663,7 @@ row existed). Replaced with a real photograph from Wikimedia Commons.
 - c543-adachihime-festival | https://www.adachikanko.net/en/spot/id-018 | Shosenji red gate (あばさー/Abasaa, public domain, via Wikimedia Commons)
 - c544-shirotan-cafe-skytree | https://prcdn.freetls.fastly.net/release_image/41446/470/41446-470-d2e1f57a41b6216d8e3baa2e54515a82-3900x2600.jpg | Shirotan collab drinks and parfait (© CREATIVE YOKO／TVアニメ『しろたん』製作委員会 ©TOKYO-SKYTREE)
 - c545-aomi-stamp-rally | https://www.kaiho.mlit.go.jp/info/kouhou/post-1365.html | Museum ship Soya (natto, public domain, via Wikimedia Commons)
+- c532-meet-your-art-annex | https://prcdn.freetls.fastly.net/release_image/45734/126/45734-126-80e780ff5a001f8c90727f21137c021b-1800x1201.jpg | Swimming Pond / Yoyogi Park ver. at MEET YOUR ART FESTIVAL 2026 Annex (Photo by Keizo Kioku, via PR Times/SoVeC)
+- c547-invisible-garden-pola-annex | https://prcdn.freetls.fastly.net/release_image/69355/71/69355-71-98de56732a872fa4b6fad1188e8af8db-2449x1632.jpg | Installation view, "Invisible Garden," POLA MUSEUM ANNEX, 2026 (Photo: Nobutada OMOTE)
+- c548-tsubakino-narumi-lurf | https://prcdn.freetls.fastly.net/release_image/99139/82/99139-82-ff99647c2f516864270b5acfb24a42be-2000x2464.jpg | "visions diagram #79" (2026, oil on panel) — official PR photo, LURF GALLERY
+- c549-sumida-park | https://commons.wikimedia.org/wiki/File:Tokyo_Sky_Tree_from_Sumida_Park_2011.JPG | Tokyo Skytree from Sumida Park, 2011 (Arashiyama, CC BY-SA 3.0) — tower under construction in this 2011 photo
