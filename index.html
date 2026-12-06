@@ -14160,6 +14160,49 @@ dialog#detail .dp-range { white-space: nowrap; flex: none; }
 /* Q-444: mine manage row aligned — two equal buttons spanning the row, edges flush with the chips above */
 #view-mine .mine-manage { justify-content: stretch; gap: 8px; }
 #view-mine .mine-manage-btn { flex: 1 1 0; text-align: center; }
+
+      /* Q-451 F2 ceremony stage (Zoe pick 2026-12-06): full-screen navy,
+         one choreographed timeline; dismissal stays tap-only (Q-229) */
+      #celebrate { background: #141b36; width: 100%; height: 100%; margin: 0; border: 0; padding: 0; }
+      #celebrate .cpanel.celeb-one { background: transparent; border: none; box-shadow: none; width: min(92vw, 400px); padding: 8px 4px; animation: none; }
+      #celebrate .cp-head { background: transparent; border: none; border-radius: 0; margin: 0 0 4px; padding: 0; color: var(--highlight); text-shadow: 4px 4px 0 #0b0f22; letter-spacing: 3px; animation: f2-head-in 0.38s cubic-bezier(0.2, 1.4, 0.3, 1) 0.1s backwards; }
+      #celebrate .cpanel.celeb-one:not(.mini) .cp-head { font-size: 54px; }
+      #celebrate .cpanel.mini .cp-head { font-size: 30px; line-height: 1.35; }
+      @keyframes f2-head-in { from { transform: scale(2.1); opacity: 0; } 60% { transform: scale(0.94); opacity: 1; } to { transform: scale(1); opacity: 1; } }
+      #celebrate .cp-stamp { top: 2px; right: 6px; background: var(--highlight); color: var(--line-c); border: 3px solid #0b0f22; box-shadow: 0 3px 0 #0b0f22; animation: f2-pop-in 0.28s cubic-bezier(0.2, 1.4, 0.3, 1) both; }
+      @keyframes f2-pop-in { from { transform: scale(2.2); opacity: 0; } 60% { transform: scale(0.92); opacity: 1; } to { transform: scale(1); opacity: 1; } }
+      #celebrate .cp-name { color: #fff6dd; font-size: 17.5px; animation: f2-name-in 0.22s ease-out 0.55s backwards; }
+      @keyframes f2-name-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+      #celebrate .cp-lines { border-top: none; margin-top: 14px; padding-top: 0; gap: 7px; }
+      #celebrate .cp-line { background: rgba(255, 246, 221, 0.08); border: 2px solid rgba(255, 246, 221, 0.32); border-radius: 8px; padding: 7px 12px; align-items: center; }
+      #celebrate .cp-line.on { animation: f2-row-in 0.24s ease-out both; }
+      @keyframes f2-row-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      #celebrate .cp-k { color: #aab4d8; }
+      #celebrate .cp-v { color: var(--highlight); }
+      #celebrate .cp-line:first-child .cp-v { background: var(--highlight); color: var(--line-c); border-radius: 6px; padding: 1px 9px; }
+      #celebrate .cp-line.piece { border-style: dashed; border-color: rgba(255, 216, 61, 0.55); }
+      #celebrate .cp-expbar { height: 12px; border: 2.5px solid #0b0f22; border-radius: 7px; background: rgba(255, 246, 221, 0.12); overflow: hidden; }
+      #celebrate .cp-expfill { height: 100%; width: 0; background: var(--highlight); transition: width 0.65s cubic-bezier(0.22, 0.9, 0.26, 1); }
+      #celebrate .cp-badgerow { border-color: #0b0f22; box-shadow: 0 3px 0 #0b0f22; animation: f2-pop-in 0.28s cubic-bezier(0.2, 1.4, 0.3, 1) both; }
+      #celebrate .clvup { border-top: 2px dashed rgba(255, 216, 61, 0.5); }
+      #celebrate .clv-big { color: var(--highlight); }
+      #celebrate .clv-title { color: #fff6dd; }
+      #celebrate .cp-itemrow canvas { background: rgba(255, 246, 221, 0.1); border-color: #0b0f22; }
+      #celebrate .cp-wear { background: var(--highlight); color: var(--line-c); border: 3px solid #0b0f22; box-shadow: 0 3px 0 #0b0f22; border-radius: 10px; font-weight: 800; }
+      #celebrate .cp-share { background: var(--highlight); color: var(--line-c); border: 3px solid #0b0f22; box-shadow: 0 3px 0 #0b0f22; border-radius: 12px; font-weight: 800; }
+      #celebrate .cp-share-note { color: #aab4d8; }
+      #celebrate .cpanel .cflavor { color: #aab4d8; text-align: center; }
+      @media (prefers-reduced-motion: reduce) {
+        #celebrate .cp-head, #celebrate .cp-name, #celebrate .cp-stamp, #celebrate .cp-badgerow, #celebrate .cp-line.on { animation: none !important; }
+        #celebrate .cp-expfill { transition: none; }
+      }
+      /* Q-451 detail: the photo takes the sheet's slack; the location
+         privacy note leaves the detail page (it stays in settings) */
+      dialog#detail .checkin-note { display: none !important; }
+      dialog#detail .detail-preview { flex: 1 1 auto; }
+      /* Q-451 mine cards: same type hierarchy as the home feed cards */
+      #view-mine .mc-name { font-weight: 700; font-size: 14.5px; }
+      #view-mine .mc-meta { font-weight: 500; font-size: 11.5px; color: rgba(34, 48, 60, 0.62); opacity: 1; }
 </style>
   </head>
   <body data-view="map">
@@ -17717,7 +17760,7 @@ var qrcode = function() {
          Progress lives in localStorage + the cloud save, so reloads
          lose nothing. Any failure is completely silent. */
       (function () {
-        var BUILD_ID = "tql-20261206-0723-q450-0148ddf7";
+        var BUILD_ID = "tql-20261206-1850-q451-a8071849";
         window.TQL_BUILD_ID = BUILD_ID;
         var TRY_KEY = "tql_ver_try";
         var lastCheck = 0;
@@ -34264,6 +34307,7 @@ function drawRunnerFrame(ctx, frame, blink) {
           : '<div class="cp-line"><span class="cp-k">' + esc(t.resExp) + '</span><span class="cp-v">+' + o.exp + " EXP</span></div>";
         if (!o.mini && o.results) {
           lines += expLine +
+            '<div class="cp-expbar"><div class="cp-expfill" data-pct="' + Math.max(0, Math.min(100, Math.round((50 - o.results.ticketIn) / 50 * 100))) + '"></div></div>' +
             '<div class="cp-line"><span class="cp-k">' + esc(t.resProg) + '</span><span class="cp-v">' + o.results.cleared + "/" + o.results.total + "</span></div>" +
             '<div class="cp-line"><span class="cp-k">' + esc(t.resTicket) + '</span><span class="cp-v">' + esc(t.resTicketIn(o.results.ticketIn)) + "</span></div>";
         } else {
@@ -34299,10 +34343,10 @@ function drawRunnerFrame(ctx, frame, blink) {
           (o.mini ? "" : '<div class="cp-stamp ps" hidden>' + esc(t.clearedStamp) + "</div>") +
           '<div class="cp-name">' + esc(o.name) + "</div>" +
           '<div class="cp-lines">' + lines + "</div>" +
-          (o.rewardItem ? '<div class="cp-itemrow"><canvas class="cp-item-cv" width="16" height="16"></canvas></div>' : "") +
-          (o.rewardItem ? '<button class="cp-wear" type="button" data-cp-wear="' + o.rewardItem + '">' + esc(t.wearNow) + "</button>" : "") +
-          (o.shareText ? '<button class="cp-share" type="button" data-cp-share>' + esc(t.shareBtn) + '</button><span class="cp-share-note" data-cp-share-note></span>' : "") +
-          (o.flavor ? '<div class="cflavor">' + esc(o.flavor) + "</div>" : "") +
+          (o.rewardItem ? '<div class="cp-itemrow cp-fadein" style="opacity:0"><canvas class="cp-item-cv" width="16" height="16"></canvas></div>' : "") +
+          (o.rewardItem ? '<button class="cp-wear cp-fadein" type="button" style="opacity:0" data-cp-wear="' + o.rewardItem + '">' + esc(t.wearNow) + "</button>" : "") +
+          (o.shareText ? '<button class="cp-share cp-fadein" type="button" data-cp-share style="opacity:0">' + esc(t.shareBtn) + '</button><span class="cp-share-note" data-cp-share-note></span>' : "") +
+          (o.flavor ? '<div class="cflavor cp-fadein" style="opacity:0">' + esc(o.flavor) + "</div>" : "") +
           "</div>";
         if (!reduced) {
           var cols = [catCol, "#f5b81d", "#fff6dd", catCol], n = o.mini ? 12 : 26;
@@ -34314,7 +34358,7 @@ function drawRunnerFrame(ctx, frame, blink) {
             s.style.width = sz + "px";
             s.style.height = (i % 4 === 0 ? sz : sz * 0.55) + "px";
             s.style.background = cols[i % 4];
-            s.style.animationDelay = (Math.random() * 0.35) + "s";
+            s.style.animationDelay = (0.15 + Math.random() * 0.3) + "s";
             s.style.animationDuration = (1.3 + Math.random() * 0.9) + "s";
             box.appendChild(s);
           }
@@ -34371,19 +34415,50 @@ function drawRunnerFrame(ctx, frame, blink) {
            rows tick in at short steps — beats of ONE window,
            never separate popups */
         var stampEl = box.querySelector(".cp-stamp");
-        if (stampEl) celebLater(function () { stampEl.hidden = false; }, reduced ? 40 : 260);
+        if (stampEl) celebLater(function () { stampEl.hidden = false; }, reduced ? 40 : 480);
         var lineEls = box.querySelectorAll(".cp-line");
         lineEls.forEach(function (ln, i) {
-          celebLater(function () { ln.classList.add("on"); sfx("move"); }, reduced ? 40 : 330 + i * 140);
+          celebLater(function () { ln.classList.add("on"); sfx("move"); }, reduced ? 40 : 900 + i * 260);
         });
         if (o.leveledTo) celebLater(function () {
           var lv = box.querySelector(".clvup");
           if (lv) { lv.hidden = false; var cv = lv.querySelector(".clv-canvas"); if (cv) drawHeroEquipped(cv, state.hero, state.gacha.equipped); }
           sfx("levelup");
-        }, reduced ? 40 : 330 + lineEls.length * 140 + 60);
+        }, reduced ? 40 : 900 + lineEls.length * 260 + 80);
         if (o.badges && o.badges.length) celebLater(function () {
           var b = box.querySelector(".cp-badgerow"); if (b) b.hidden = false;
-        }, reduced ? 40 : 330 + lineEls.length * 140 + (o.leveledTo ? 320 : 60));
+        }, reduced ? 40 : 900 + lineEls.length * 260 + (o.leveledTo ? 380 : 80));
+        /* Q-451 (F2): the numbers count up ON the row beats (ease-out,
+           ~430ms), the ticket EXP bar fills with the first row, and the
+           action elements fade in only after the last beat — one
+           timeline, nothing racing anything else. */
+        lineEls.forEach(function (ln, i) {
+          var v = ln.querySelector(".cp-v");
+          if (!v) return;
+          var m = /^\+(\d+)/.exec(v.textContent);
+          if (!m) return;
+          var target = parseInt(m[1], 10), rest = v.textContent.slice(m[0].length);
+          celebLater(function () {
+            if (reduced) return;
+            var t0 = null;
+            function stepCU(ts) {
+              if (!t0) t0 = ts;
+              var k = Math.min(1, (ts - t0) / 430), e2 = 1 - Math.pow(1 - k, 3);
+              v.textContent = "+" + Math.round(target * e2) + rest;
+              if (k < 1) requestAnimationFrame(stepCU);
+            }
+            requestAnimationFrame(stepCU);
+          }, reduced ? 40 : 900 + i * 260);
+        });
+        var expFill = box.querySelector(".cp-expfill");
+        if (expFill) celebLater(function () { expFill.style.width = expFill.getAttribute("data-pct") + "%"; }, reduced ? 40 : 900);
+        var lastBeat = 900 + lineEls.length * 260 + (o.leveledTo ? 380 : 80) + (o.badges && o.badges.length ? 260 : 0);
+        box.querySelectorAll(".cp-itemrow.cp-fadein, .cp-wear.cp-fadein").forEach(function (el) {
+          celebLater(function () { el.style.transition = "opacity .25s ease-out"; el.style.opacity = "1"; }, reduced ? 40 : 900 + lineEls.length * 260 + 40);
+        });
+        box.querySelectorAll(".cp-share.cp-fadein, .cflavor.cp-fadein").forEach(function (el) {
+          celebLater(function () { el.style.transition = "opacity .3s ease-out"; el.style.opacity = "1"; }, reduced ? 40 : lastBeat + 220);
+        });
         /* Q-229 (Zoe, device, twice in one day): NO auto-dismiss.
            This timer closed the settlement window 2.9s after it
            opened — she was still reading / about to tap the
