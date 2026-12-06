@@ -860,3 +860,16 @@ row existed). Replaced with a real photograph from Wikimedia Commons.
 - c741-minkuru-stamp-rally | https://bookhousecafe.jp/ | Book House Cafe interior — official Book House Cafe site gallery
 - c750-shinagawa-shrine | https://commons.wikimedia.org/wiki/File:Shinagawa-jinja_11.jpg | Shinagawa Fuji lava slope and 'Fuji Tozando' stone monument, by Higa4 (CC0) — Wikimedia Commons
 - c752-tokorozawa-aviation-museum | https://commons.wikimedia.org/wiki/File:Tokorozawa_Aviation_Museum,_Saitama.jpg | Hangar hall with helicopter and trainer aircraft (CC BY 2.0) — Wikimedia Commons
+- c753-denbus-museum | https://www.tokyu.co.jp/denbus/ | Train and Bus Museum diorama — Tokyu Corporation, official museum site
+- c754-bunkamura-sumiyoshi-akiko | https://prcdn.freetls.fastly.net/release_image/31037/337/31037-337-29756aa117fa8292d8b5a1101fb556d9-1625x1323.jpg | Akiko Sumiyoshi, 'Bouquet' (acrylic, gold leaf, panel) — Bunkamura Gallery 8/ exhibition lineup, PR Times
+- c755-bunkamura-realist-group-2027 | https://prcdn.freetls.fastly.net/release_image/31037/337/31037-337-1248e78ede839a259c965e20dde3c4df-2572x2544.jpg | Osamu Omi, 'Utsushi' (oil on panel, reference work) — Bunkamura Gallery 8/ exhibition lineup, PR Times
+- c756-nezu-horu-urushi | https://artexhibition.jp/wp-content/uploads/2026/12/20261204_1455421.jpg | Ryushu (red carved lacquer) lidded box, Qing dynasty, Nezu Museum collection — press preview photo via artexhibition.jp
+- c757-matsuoka-hyakka-seika | https://www.matsuoka-museum.jp/wp-content/uploads/2026/10/2692366052dd8f59b75f4bffd10817fe-1024x1024.jpg | Blue-and-white porcelain bowl with fish and lotus design — Matsuoka Museum of Art, official exhibition page
+- c758-katsu-kaishu-young-travellers | https://prcdn.freetls.fastly.net/release_image/135651/25/135651-25-45884d23fa02f002e9b851bb709d2624-826x352.jpg | Letter from Tokutomi Soho to Katsu Kaishu, 22 April 1896 — Katsu Kaishu Memorial Museum, Ota City PR (PR Times)
+- c759-spiral-haze-candles-2026 | https://www.spiral.co.jp/wp-content/uploads/2026/11/79FEE4A3-6CF8-4D7B-88BC-E660E397B020.jpg | HAZE Japanese wax candles in wooden boxes — Spiral Market Aoyama, official Spiral topic page
+- c760-nogeyama-zoo | https://commons.wikimedia.org/wiki/File:Red_panda_of_Nogeyama_Zoo;_2013_(01).jpg | Red panda at Nogeyama Zoo, 2013 — Toshihiro Gamo, Wikimedia Commons (CC BY 2.0)
+- c761-haneda-shrine | https://commons.wikimedia.org/wiki/File:Haneda-jinja_14.jpg | Haneda Inari Shrine in the Haneda Shrine grounds — Higa4, Wikimedia Commons (CC0)
+- c762-anamori-inari-shrine | https://commons.wikimedia.org/wiki/File:Anamori-Inari-jinja_Shrine_-_Ota_Tokyo_2026_Oct_22_various_09.jpg | Stone Fuji mound at Anamori Inari Shrine — Nesnad, Wikimedia Commons (CC BY 4.0)
+- c763-togo-shrine | https://commons.wikimedia.org/wiki/File:Togo_Shrine_@_Harajuku_(11931557663).jpg | Togo Shrine, Harajuku — Guilhem Vellut, Wikimedia Commons (CC BY 2.0)
+- c764-shiba-daijingu | https://commons.wikimedia.org/wiki/File:Shiba-daijingu_09.jpg | Shiba Daijingu entrance lanterns — Higa4, Wikimedia Commons (CC0)
+- c765-tamagawa-sengen-shrine | https://commons.wikimedia.org/wiki/File:Tamagawa_Sengenjinja_shrine_001.jpg | Tamagawa Sengen Shrine — 東京特許許可局, Wikimedia Commons (CC BY-SA 4.0)
