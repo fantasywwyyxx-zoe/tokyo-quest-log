@@ -873,3 +873,8 @@ row existed). Replaced with a real photograph from Wikimedia Commons.
 - c763-togo-shrine | https://commons.wikimedia.org/wiki/File:Togo_Shrine_@_Harajuku_(11931557663).jpg | Togo Shrine, Harajuku — Guilhem Vellut, Wikimedia Commons (CC BY 2.0)
 - c764-shiba-daijingu | https://commons.wikimedia.org/wiki/File:Shiba-daijingu_09.jpg | Shiba Daijingu entrance lanterns — Higa4, Wikimedia Commons (CC0)
 - c765-tamagawa-sengen-shrine | https://commons.wikimedia.org/wiki/File:Tamagawa_Sengenjinja_shrine_001.jpg | Tamagawa Sengen Shrine — 東京特許許可局, Wikimedia Commons (CC BY-SA 4.0)
+- c766-hakusan-shrine | https://commons.wikimedia.org/wiki/File:Hakusanjinja-bunkyoku-main-a-June13-2015.jpg | Hakusan Shrine main hall through hydrangeas — Nesnad, Wikimedia Commons (CC BY-SA 4.0)
+- c767-yoyogi-hachimangu | https://commons.wikimedia.org/wiki/File:Yoyogi_Hachimangu_2012-10-15.jpg | Yoyogi Hachimangu stone steps, torii and shrine stele — Asanagi, Wikimedia Commons (CC0)
+- c768-yanaka-cemetery | https://commons.wikimedia.org/wiki/File:Yanaka_cemetery.jpg | Cherry-blossom tunnel on the central avenue, Yanaka Cemetery — Multa, Wikimedia Commons (CC BY-SA 3.0)
+- c769-kaishu-memorial-museum | https://commons.wikimedia.org/wiki/File:2025_Katsu_Kaishu_Memorial_Museum.jpg | Art Deco facade of the former Seimei Bunko (Katsu Kaishu Memorial Museum) — Kakidai, Wikimedia Commons (CC BY-SA 4.0)
+- c770-ishihara-gojin | https://www.yayoi-yumeji-museum.jp/yayoi/exhibition/now.html | Cropped from the official exhibition poster — Gojin Ishihara, skeleton in the mirror, from 'Sekai Yokai Zukan' (1973), Yayoi Museum official page; red poster-edge strip removed in crop
