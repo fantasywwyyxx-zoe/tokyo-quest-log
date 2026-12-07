@@ -17760,7 +17760,7 @@ var qrcode = function() {
          Progress lives in localStorage + the cloud save, so reloads
          lose nothing. Any failure is completely silent. */
       (function () {
-        var BUILD_ID = "tql-20261207-0750-q454-6b2c8662";
+        var BUILD_ID = "tql-20261207-1420-q455-04d150a0";
         window.TQL_BUILD_ID = BUILD_ID;
         var TRY_KEY = "tql_ver_try";
         var lastCheck = 0;
@@ -35558,6 +35558,13 @@ function drawRunnerFrame(ctx, frame, blink) {
       function showCoinMsg(text, ms) {
         var el = document.getElementById("coinToast");
         if (!el || !text) return;
+        /* Q-455: an open <dialog> paints in the top layer above every
+           body-level fixed element, so a body-level toast never renders
+           while the detail (or any) dialog is open. Host the toast inside
+           the open dialog when there is one -- hostSheet() falls back to
+           document.body when there is not -- exactly as #sharePick and
+           #mapPick already do. */
+        hostSheet(el);
         el.textContent = text;
         el.classList.add("show");
         if (coinMsgTimer) clearTimeout(coinMsgTimer);
