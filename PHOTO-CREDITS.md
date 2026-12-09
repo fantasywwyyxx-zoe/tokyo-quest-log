@@ -883,3 +883,7 @@ row existed). Replaced with a real photograph from Wikimedia Commons.
 - c776-ikegami-plum-garden | https://commons.wikimedia.org/wiki/File:Ikegami_Baien_plum_garden_-_2024_Feb_27_various.jpeg | Ikegami Plum Garden hillside in plum season — Nesnad, Wikimedia Commons (CC BY 4.0); cropped from a 5:1 panorama (central plum slope)
 - c777-okamoto-minkaen | https://commons.wikimedia.org/wiki/File:Kyu_Nagasaki-ke_Jutaku_(Okamoto_Park%27s_Old_Farmhouse_Garden).jpg | Thatched Nagasaki family farmhouse, Okamoto Park Folk House Garden — Suikotei, Wikimedia Commons (CC BY 4.0)
 - c778-bajikoen | https://commons.wikimedia.org/wiki/File:Bajikoen_in_April_2025_(40542).jpg | JRA Equestrian Park stables and white-fenced arena — Syced, Wikimedia Commons (CC0)
+- c779-senzokuike-park | https://commons.wikimedia.org/wiki/File:Senzokuike_Park_-_panoramio.jpg | Senzokuike Park pond with boats, weeping cherry and willow — AMANO Jun-ichi, Wikimedia Commons (CC BY 3.0)
+- c780-chidorigafuchi | https://commons.wikimedia.org/wiki/File:Cherry_blossoms_and_boat_at_Chidorigafuchi.jpg | Cherry blossoms and boat at Chidorigafuchi — Kirin7739, Wikimedia Commons (CC BY 4.0)
+- c783-jal-sky-museum | https://commons.wikimedia.org/wiki/File:JAL_SKY_MUSEUM20251204a.jpg | JAL SKY MUSEUM hangar with J-AIR aircraft and engine under maintenance — 武田信徳, Wikimedia Commons (CC BY 4.0)
+- c784-ginza-sony-park | https://commons.wikimedia.org/wiki/File:Ginza_Sony_Park_night.jpg | Ginza Sony Park at night, lattice frame and SONY logo — 藤沢ぐぺ, Wikimedia Commons (CC0)
