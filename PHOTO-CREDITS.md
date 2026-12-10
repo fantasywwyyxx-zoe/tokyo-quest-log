@@ -887,3 +887,10 @@ row existed). Replaced with a real photograph from Wikimedia Commons.
 - c780-chidorigafuchi | https://commons.wikimedia.org/wiki/File:Cherry_blossoms_and_boat_at_Chidorigafuchi.jpg | Cherry blossoms and boat at Chidorigafuchi — Kirin7739, Wikimedia Commons (CC BY 4.0)
 - c783-jal-sky-museum | https://commons.wikimedia.org/wiki/File:JAL_SKY_MUSEUM20251204a.jpg | JAL SKY MUSEUM hangar with J-AIR aircraft and engine under maintenance — 武田信徳, Wikimedia Commons (CC BY 4.0)
 - c784-ginza-sony-park | https://commons.wikimedia.org/wiki/File:Ginza_Sony_Park_night.jpg | Ginza Sony Park at night, lattice frame and SONY logo — 藤沢ぐぺ, Wikimedia Commons (CC0)
+- c785-aoyama-cemetery | https://commons.wikimedia.org/wiki/File:Aoyama-Cemetery-01.jpg | Aoyama Cemetery central avenue, cherry tunnel with gravestones — Rs1421, Wikimedia Commons (CC BY-SA 3.0)
+- c786-oji-shrine | https://commons.wikimedia.org/wiki/File:Oji_Shrine_01.JPG | Oji Shrine hall with verdigris roof and great tree — tak1701d, Wikimedia Commons (CC BY-SA 3.0)
+- c787-wadakura-fountain-park | https://commons.wikimedia.org/wiki/File:Wadakura_Fountain_Park,_Tokyo.jpg | Wadakura Fountain Park chrysanthemum fountain with spray — Maksym Kozlenko, Wikimedia Commons (CC BY-SA 3.0)
+- c788-manseibashi | https://commons.wikimedia.org/wiki/File:Manseibashi_Viaduct_%26_JR_Kanda_Manseibashi_Building_at_night_(2014-09-28_18.17.09_by_superidoljp).jpg | Manseibashi red-brick viaduct arches over the Kanda River at night — superidoljp, Wikimedia Commons (CC BY-SA 2.0)
+- c789-telecom-center | https://commons.wikimedia.org/wiki/File:Telecom_Center_@_Odaiba_(9733415138).jpg | Telecom Center Odaiba glass dome ceiling — Guilhem Vellut, Wikimedia Commons (CC BY 2.0)
+- c790-2k540 | https://commons.wikimedia.org/wiki/File:2k540_AKI-OKA_ARTISAN_-_Tokyo_IMG_1223_(13002018185).jpg | 2k540 AKI-OKA ARTISAN arcade interior under the viaduct — William J Sisti, Wikimedia Commons (CC BY-SA 2.0)
+- c791-akigawa-stamp-rally | https://gurutto-akiryu.tokyo/news/event261001 | Furea Itsukaichi wooden great-roof building under blue sky — Akigawa Valley Tourism Promotion Council, official page photo
